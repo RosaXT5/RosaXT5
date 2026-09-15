@@ -1,7 +1,7 @@
 
 # 🫧 About Me:
-## Hi, I'm Rosa!! ˚˖𓍢ִ໋❀
-<br>- 𖦹 A 4th year [Computer Science](https://www.meredith.edu/computer-science/) Student at Meredith College & minoring in Data Science ~<br>- 𖦹  Currently Learning: Python, C++ & Data Structure and Algorithms <br>- 𖦹 Seeking Internships in: Web Developer, Software Engineer, IT, etc.<br>- 𖦹 Currently building personal projects to strengthen my skills
+## print("Hi, My name is Rosa!!") ˚˖𓍢ִ໋❀
+<br>- 𖦹 A 4th year [Computer Science](https://www.meredith.edu/computer-science/) Student at Meredith College & Minoring in Data Science ~<br>- 𖦹  Currently Learning & Expanding my Skills: Python, Java, C++ & Data Structure and Algorithms <br>- 𖦹 Seeking Internships in: Cybersecurity Analyst/Engineer, Web Developer, Software Developer, and Information Technology Auditor <br>- 𖦹 Currently building personal projects to strengthen my skills!
 
 
 ### ｡🧷𖦹 Socials:
